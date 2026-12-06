@@ -1,9 +1,5 @@
 # TP3 – Visualisation des déchets en déchèterie (D3.js v7)
 
-TP sur l'évolution des tonnages de déchets en déchèterie par département.
-**Étape actuelle :** carte choroplèthe des tonnages DEEE avec info-bulle et
-valeurs structurées par année, avec curseur temporel pour naviguer entre
-2009 et 2021.
 
 ## Arborescence
 
@@ -19,28 +15,13 @@ valeurs structurées par année, avec curseur temporel pour naviguer entre
 
 ## Données à placer dans `data/`
 
-1. **Fond de carte** : `departements-version-simplifiee.geojson` du dépôt
-   GitHub `gregoiredavid/france-geojson` (propriétés `code` et `nom`).
-2. **Données ADEME** : le jeu « tonnages de déchets en déchèterie par département »
-   donné dans l'énoncé, exporté en CSV et renommé `dechets.csv`.
-   Colonnes utilisées : `ANNEE`, `DEPARTEMENT`, `L_TYP_REG_DECHET`, `TONNAGE_T`.
-
-## Lancer en local
-
-Les navigateurs bloquent `d3.csv` / `d3.json` en `file://`, il faut un serveur :
-
-```bash
-python3 -m http.server 8000
-# puis ouvrir http://localhost:8000
-```
-
-(ou l'extension « Live Server » de VS Code)
+1. **Fond de carte** : `departements-version-simplifiee.geojson` 
+2. **Données ADEME** : le jeu « tonnages de déchets en déchèterie par département » `dechets.csv`.
+  
 
 ## Hébergement (GitHub Pages)
 
-Pousser le dépôt sur GitHub → *Settings* → *Pages* → *Deploy from a branch* →
-`main` / `(root)`. La page est servie sur `https://<utilisateur>.github.io/<depot>/`.
-Sur GitLab, utiliser GitLab Pages avec un `.gitlab-ci.yml` qui copie les fichiers dans `public/`.
+lien web: https://wissal-oueslati.github.io/tp3-carte-dechets/
 
 ## Avancement
 
