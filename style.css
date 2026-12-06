@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  padding: 1.5rem;
+  color: #243746;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 0.3rem;
+  text-align: center;
+}
+
+.sous-titre {
+  margin: 0;
+  color: #52616b;
+  text-align: center;
+}
+
+#controle-annee {
+  width: 520px;
+  max-width: 100%;
+  margin: 1.5rem auto 1rem;
+  text-align: center;
+}
+
+#controle-annee label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+#annee-label {
+  padding: 0.2rem 0.6rem;
+  color: #fff;
+  background: #1b7837;
+  border-radius: 1rem;
+}
+
+#slider {
+  width: 100%;
+  margin: 0.6rem 0 0;
+  accent-color: #1b7837;
+}
+
+#annees-repere {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 0.3rem;
+  color: #52616b;
+  font-size: 0.8rem;
+}
+
+#legende {
+  width: 300px;
+  max-width: 100%;
+  margin: 0 auto 1.5rem;
+}
+
+#legende-couleur {
+  height: 12px;
+  margin-top: 0.35rem;
+  border-radius: 1rem;
+}
+
+.legende-valeurs {
+  display: flex;
+  justify-content: space-between;
+  color: #52616b;
+  font-size: 0.85rem;
+}
+
+.legende-absence {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+  color: #52616b;
+  font-size: 0.8rem;
+}
+
+.legende-absence span {
+  width: 12px;
+  height: 12px;
+  background: #ccc;
+  border: 1px solid #999;
+}
+
+#carte {
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+#carte svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.tooltip {
+  position: absolute;
+  padding: 0.4rem 0.6rem;
+  background: white;
+  border: 1px solid #999;
+  pointer-events: none;
+}
